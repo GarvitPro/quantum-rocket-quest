@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quantum-rocket-quest"
+version = "2.0.0"
+description = "A Qiskit-powered arcade shooter and two-qubit flight lab"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["pygame-ce>=2.5.3,<3", "qiskit>=2,<3"]
+
+[project.scripts]
+quantum-rocket-quest = "quest.app:main"
+
+[tool.setuptools]
+packages = ["quest"]
